@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A Allyo conecta demandas de marketing a squads criativos sob medida, combinando especialistas, automação e IA em um único fluxo."
+    />
+    <meta name="theme-color" content="#0d1e1d" />
+    <title>Allyo | Design e marketing sob demanda</title>
+    <link rel="icon" href="public/assets/allyo-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" id="topo">
+      <div class="nav-shell">
+        <a class="brand" href="#topo" aria-label="Allyo, página inicial">
+          <img src="public/assets/allyo-logo.svg" alt="Allyo" />
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navegação principal">
+          <a href="#como-funciona">Como funciona</a>
+          <div class="services-nav-item">
+            <button class="services-nav-toggle" type="button" aria-expanded="false" aria-controls="services-menu">
+              Serviços <span aria-hidden="true">⌄</span>
+            </button>
+
+            <div class="services-mega-menu" id="services-menu" hidden>
+              <div class="mega-menu-inner">
+                <div class="mega-menu-intro">
+                  <p>CATÁLOGO ALLYO</p>
+                  <h2>Tudo que sua demanda pode precisar.</h2>
+                  <a href="#servicos">Ver como montamos o squad <span aria-hidden="true">↘</span></a>
+                </div>
+
+                <section class="mega-menu-group mega-menu-creative" aria-labelledby="mega-creative-title">
+                  <h3 id="mega-creative-title">Criação e marca</h3>
+                  <a href="#servicos"><strong>Peças publicitárias</strong><small>Campanhas e mídia paga</small></a>
+                  <a href="#servicos"><strong>Conteúdo social</strong><small>Assets para todos os canais</small></a>
+                  <a href="#servicos"><strong>Branding</strong><small>Identidade e sistemas de marca</small></a>
+                  <a href="#servicos"><strong>Apresentações</strong><small>Decks, propostas e narrativas</small></a>
+                  <a href="#servicos"><strong>Ilustração</strong><small>Linguagens visuais autorais</small></a>
+                  <a href="#servicos"><strong>Design editorial</strong><small>Relatórios, guias e e-books</small></a>
+                  <a href="#servicos"><strong>Embalagens e materiais</strong><small>Marca aplicada ao mundo físico</small></a>
+                  <a href="#servicos"><strong>Mídia exterior</strong><small>OOH, DOOH e desdobramentos</small></a>
+                </section>
+
+                <section class="mega-menu-group mega-menu-production" aria-labelledby="mega-production-title">
+                  <h3 id="mega-production-title">Produção e digital</h3>
+                  <a href="#servicos"><strong>Produção de vídeo</strong><small>Do roteiro à pós-produção</small></a>
+                  <a href="#servicos"><strong>Motion design</strong><small>Animação para marcas e produtos</small></a>
+                  <a href="#servicos"><strong>Fotografia</strong><small>Produto, campanha e lifestyle</small></a>
+                  <a href="#servicos"><strong>Web design</strong><small>Sites e experiências de marca</small></a>
+                  <a href="#servicos"><strong>UX e UI</strong><small>Interfaces claras e consistentes</small></a>
+                  <a href="#servicos"><strong>Landing pages</strong><small>Páginas pensadas para converter</small></a>
+                  <a href="#servicos"><strong>E-mail design</strong><small>Campanhas e fluxos recorrentes</small></a>
+                  <a href="#servicos"><strong>Design 3D e CGI</strong><small>Imagens, produtos e ambientes</small></a>
+                </section>
+
+                <section class="mega-menu-group mega-menu-strategy" aria-labelledby="mega-strategy-title">
+                  <h3 id="mega-strategy-title">Estratégia, conteúdo e IA</h3>
+                  <a href="#servicos"><strong>Estratégia de campanha</strong><small>Conceito, mensagem e canais</small></a>
+                  <a href="#servicos"><strong>Direção criativa</strong><small>Uma visão para todas as entregas</small></a>
+                  <a href="#servicos"><strong>Redação e copy</strong><small>Textos para comunicar e converter</small></a>
+                  <a href="#servicos"><strong>Conteúdo always-on</strong><small>Produção contínua para a marca</small></a>
+                  <a href="ia-com-criterio.html"><strong>Automação com IA</strong><small>Menos repetição no processo</small></a>
+                  <a href="ia-com-criterio.html"><strong>Variações em escala</strong><small>Formatos, idiomas e mercados</small></a>
+                  <a href="ia-com-criterio.html"><strong>Consultoria em IA</strong><small>Fluxos úteis para o seu time</small></a>
+                  <a href="#servicos"><strong>Campanhas integradas</strong><small>Uma ideia conectando todas as frentes</small></a>
+                </section>
+              </div>
+            </div>
+          </div>
+          <a href="#operacoes">Modelos</a>
+          <div class="why-nav-item">
+            <button class="why-nav-toggle" type="button" aria-expanded="false" aria-controls="why-menu">
+              Por que Allyo <span aria-hidden="true">⌄</span>
+            </button>
+
+            <div class="why-mega-menu" id="why-menu" hidden>
+              <div class="why-menu-inner">
+                <a class="why-menu-card" href="talento.html">
+                  <span class="why-menu-image"><img src="public/assets/talent/team-hero.jpg" alt="Equipe criativa reunida em uma conversa" /></span>
+                  <strong>Nosso talento criativo</strong>
+                  <small>Conheça quem entra no contexto da sua marca</small>
+                </a>
+                <a class="why-menu-card" href="ia-com-criterio.html">
+                  <span class="why-menu-image"><img src="public/assets/ai/ai-hero-thumb.jpg" alt="Diretora criativa avaliando referências em um estúdio" /></span>
+                  <strong>IA com critério</strong>
+                  <small>Tecnologia aplicada sem perder o julgamento humano</small>
+                </a>
+                <a class="why-menu-card" href="forma-de-trabalhar.html">
+                  <span class="why-menu-image"><img src="public/assets/talent/team-table.png" alt="Time colaborando ao redor de uma mesa" /></span>
+                  <strong>Nossa forma de trabalhar</strong>
+                  <small>Um fluxo que conecta briefing, pessoas e entrega</small>
+                </a>
+              </div>
+            </div>
+          </div>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="button button-lime button-small" href="#contato">Enviar briefing</a>
+          <a class="button button-outline button-small" href="#entrar">Entrar</a>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Abrir menu</span>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-menu" aria-label="Navegação móvel" hidden>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#operacoes">Modelos</a>
+        <a href="#diferencial">Por que Allyo</a>
+        <a class="mobile-nav-subitem" href="talento.html">Nosso talento criativo</a>
+        <a class="mobile-nav-subitem" href="ia-com-criterio.html">IA com critério</a>
+        <a class="mobile-nav-subitem" href="forma-de-trabalhar.html">Nossa forma de trabalhar</a>
+        <a class="button button-lime" href="#contato">Enviar briefing</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="allyo-hero dark-section" aria-labelledby="hero-title">
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <h1 id="hero-title"><span>Mais ideias <em>no ar.</em></span><span>Menos trabalho preso <em>no fluxo.</em></span></h1>
+            <p class="hero-lead">A Allyo conecta suas demandas a um squad criativo sob medida, combinando especialistas, automação e IA para levar cada projeto do briefing à publicação.</p>
+            <div class="hero-actions">
+              <a class="button button-lime" href="#contato">Enviar um briefing</a>
+              <a class="text-link" href="#como-funciona">Ver como funciona <span aria-hidden="true">↘</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase" aria-label="Portfólio de entregas e materiais desenvolvidos pela Allyo">
+          <div class="showcase-columns">
+            <!-- Coluna 1 -->
+            <div class="showcase-column col-1">
+              <div class="showcase-track">
+                <article class="portfolio-card">
+                  <img src="public/assets/portfolio/card-reddit.jpg" alt="reddit" loading="eager" />
+                </article>
+                <article class="portfolio-card">
+                  <img src="public/assets/portfolio/card-pharmacy.jpg" alt="amazon pharmacy" loading="eager" />
+                </article>
+                <article class="portfolio-card">
+                  <img src="public/assets/portfolio/food-grubhub.png" alt="Grubhub" loading="eager" />
+                </article>
+                <article class="portfolio-card">
+                  <img src="public/assets/portfolio/card-treatwell.jpg" alt="treatwell" loading="eager" />
+                </article>
+                <!-- Loop contínuo -->
+                <article class="portfolio-card" aria-hidden="true">
+                  <img src="public/assets/portfolio/card-reddit.jpg" alt="" />
+                </article>
+                <article class="portfolio-card" aria-hidden="true">
+                  <img src="public/assets/portfolio/card-pharmacy.jpg" alt="" />
+                </article>
+                <article class="portfolio-card" aria-hidden="true">
+                  <img src="public/assets/portfolio/food-grubhub.png" alt="" />
+                </article>
+                <article class="portfolio-card" aria-hidden="true">
+                  <img src="public/assets/portfolio/card-treatwell.jpg" alt="" />
+                </article>
+              </div>
+            </div>
+
+            <!-- Coluna 2 -->
+            <div class="showcase-column col-2">
+              <div class="showcase-track">
+                <article class="portfolio-card">
+                  <img src="public/assets/portfolio/card-collabera.jpg" alt="Collabera" loading="eager" />
+                </article>
+                <article class="portfolio-card">
+                  <img src="public/assets/portfolio/card-antler.jpg" alt="ANTLER" loading="eager" />
+                </article>
+                <article class="portfolio-card">
+                  <img src="public/assets/portfolio/card-bolt.jpg" alt="BOLT" loading="eager" />
+                </article>
+                <article class="portfolio-card">
+                  <img src="public/assets/portfolio/cocktail-pernod.png" alt="Pernod Ricard" loading="eager" />
+                </article>
+                <!-- Loop contínuo -->
+                <article class="portfolio-card" aria-hidden="true">
+                  <img src="public/assets/portfolio/card-collabera.jpg" alt="" />
+                </article>
+                <article class="portfolio-card" aria-hidden="true">
+                  <img src="public/assets/portfolio/card-antler.jpg" alt="" />
+                </article>
+                <article class="portfolio-card" aria-hidden="true">
+                  <img src="public/assets/portfolio/card-bolt.jpg" alt="" />
+                </article>
+                <article class="portfolio-card" aria-hidden="true">
+                  <img src="public/assets/portfolio/cocktail-pernod.png" alt="" />
+                </article>
+              </div>
+            </div>
+
+            <!-- Coluna 3 -->
+            <div class="showcase-column col-3">
+              <div class="showcase-track">
+                <article class="portfolio-card">
+                  <img src="public/assets/portfolio/card-oyster.jpg" alt="Oyster" loading="eager" />
+                </article>
+                <article class="portfolio-card">
+                  <img src="public/assets/portfolio/hardware-roland.png" alt="Roland" loading="eager" />
+                </article>
+                <article class="portfolio-card">
+                  <img src="public/assets/portfolio/merch-otto.png" alt="otto" loading="eager" />
+                </article>
+                <article class="portfolio-card">
+                  <img src="public/assets/portfolio/editorial-colgate.png" alt="Colgate-Palmolive" loading="eager" />
+                </article>
+                <!-- Loop contínuo -->
+                <article class="portfolio-card" aria-hidden="true">
+                  <img src="public/assets/portfolio/card-oyster.jpg" alt="" />
+                </article>
+                <article class="portfolio-card" aria-hidden="true">
+                  <img src="public/assets/portfolio/hardware-roland.png" alt="" />
+                </article>
+                <article class="portfolio-card" aria-hidden="true">
+                  <img src="public/assets/portfolio/merch-otto.png" alt="" />
+                </article>
+                <article class="portfolio-card" aria-hidden="true">
+                  <img src="public/assets/portfolio/editorial-colgate.png" alt="" />
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="audience-strip light-section" aria-label="Para quem a Allyo foi criada">
+        <div class="container audience-inner">
+          <p>Para equipes que têm mais ideias do que braços.</p>
+          <div class="audience-list">
+            <span>Marketing</span><span>Produto</span><span>Growth</span><span>Branding</span><span>Conteúdo</span>
+          </div>
+        </div>
+        <div class="container trusted-logos-wrap">
+          <p class="trusted-caption">CRIATIVIDADE EM ALTA ESCALA PARA GRANDES MARCAS</p>
+          <div class="trusted-logos-container">
+            <img class="trusted-logos-img" src="public/assets/figma-1.png" alt="Marcas e ecossistemas parceiros" />
+          </div>
+        </div>
+      </section>
+
+      <section class="process light-section" id="como-funciona" aria-labelledby="process-title">
+        <div class="container">
+          <div class="section-split">
+            <header class="section-heading align-left">
+              <h2 id="process-title">Uma porta de entrada. <em>Todo o fluxo em movimento.</em></h2>
+            </header>
+            <p class="section-intro-copy">Você traz o contexto. A Allyo organiza as pessoas, ferramentas e etapas necessárias para transformar a demanda em trabalho pronto para circular.</p>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-card process-card-lime">
+              <span class="process-number">01</span>
+              <div><small>ENTRADA</small><h3>Conte o que precisa acontecer</h3><p>Briefing, objetivo, prazo e referências entram por um único canal, mesmo quando a demanda ainda está meio aberta.</p></div>
+            </article>
+            <article class="process-card process-card-pink">
+              <span class="process-number">02</span>
+              <div><small>ORQUESTRAÇÃO</small><h3>A Allyo desenha o melhor caminho</h3><p>Montamos o squad, estruturamos o fluxo e combinamos inteligência humana com automações úteis.</p></div>
+            </article>
+            <article class="process-card process-card-blue">
+              <span class="process-number">03</span>
+              <div><small>SAÍDA</small><h3>O trabalho chega pronto para rodar</h3><p>Entregas organizadas, revisões mais claras e continuidade para o próximo ciclo de produção.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="services light-section" id="servicos" aria-labelledby="services-title">
+        <div class="container-wide">
+          <header class="section-heading centered services-heading">
+            <h2 id="services-title">Uma demanda pode virar <em>muitos formatos.</em> A Allyo conecta cada um ao <em>squad certo.</em></h2>
+          </header>
+
+          <div class="services-map" data-service-sequence>
+            <div class="service-tags" aria-label="Serviços oferecidos">
+              <span>Peça publicitária</span><span>Conteúdo social</span><span>Produção de vídeo</span>
+              <span>Fotografia</span><span>Motion design</span><span>Apresentações</span>
+              <span>Web &amp; UI</span><span>Mídia exterior</span><span>Ilustração</span>
+              <span>E-mail</span><span>Estratégia de marca</span><span>Design 3D</span>
+              <span>Redação</span><span>Automação com IA</span><span>Campanhas integradas</span>
+              <span>Variações de peças</span><span>...e mais</span>
+            </div>
+
+            <div class="capabilities-matrix">
+              <article class="capability-card">
+                <div class="capability-header">
+                  <span class="capability-index">01</span>
+                  <h3>Branding &amp; Identidade</h3>
+                </div>
+                <p>Sistemas visuais completos, manuais de marca, tipografia e diretrizes de identidade para consistência em todos os canais.</p>
+                <div class="capability-tags">
+                  <span>Brand books</span><span>Design systems</span><span>Iconografia</span><span>Tipografia</span>
+                </div>
+              </article>
+
+              <article class="capability-card">
+                <div class="capability-header">
+                  <span class="capability-index">02</span>
+                  <h3>Campanhas &amp; Publicidade</h3>
+                </div>
+                <p>Conceito criativo desdobrado em múltiplos formatos para mídia paga, redes sociais e pontos de contato de alta conversão.</p>
+                <div class="capability-tags">
+                  <span>Key visuals</span><span>Ads digitais</span><span>OOH</span><span>Estáticos &amp; Carrosséis</span>
+                </div>
+              </article>
+
+              <article class="capability-card">
+                <div class="capability-header">
+                  <span class="capability-index">03</span>
+                  <h3>Design 3D &amp; Embalagem</h3>
+                </div>
+                <p>Modelagem 3D fotorealista, texturização, key visuals de produto, embalagens estruturais e unboxing experience.</p>
+                <div class="capability-tags">
+                  <span>Renders 3D</span><span>Embalagens</span><span>Merchandising</span><span>Visualização de produto</span>
+                </div>
+              </article>
+
+              <article class="capability-card">
+                <div class="capability-header">
+                  <span class="capability-index">04</span>
+                  <h3>Motion &amp; Vídeo</h3>
+                </div>
+                <p>Animações fluidas, vinhetas, cutdowns publicitários, reels dinâmicos e motion design que prende a atenção.</p>
+                <div class="capability-tags">
+                  <span>Motion graphics</span><span>Social videos</span><span>Reels &amp; Shorts</span><span>Animação 3D</span>
+                </div>
+              </article>
+
+              <article class="capability-card">
+                <div class="capability-header">
+                  <span class="capability-index">05</span>
+                  <h3>Web &amp; Experiências Digitais</h3>
+                </div>
+                <p>Landing pages de lançamento, interfaces web responsivas, componentes modulares e otimização de conversão.</p>
+                <div class="capability-tags">
+                  <span>Landing pages</span><span>UI Design</span><span>Prototipagem</span><span>Design responsivo</span>
+                </div>
+              </article>
+
+              <article class="capability-card">
+                <div class="capability-header">
+                  <span class="capability-index">06</span>
+                  <h3>Produção Always-On &amp; IA</h3>
+                </div>
+                <p>Geração de variações em escala com aceleração por IA, mantendo curadoria artística humana rigorosa.</p>
+                <div class="capability-tags">
+                  <span>Variações de formato</span><span>Automação</span><span>Localização</span><span>Ritmo semanal</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="outcomes dark-section" id="solucoes" aria-labelledby="outcomes-title">
+        <div class="container">
+          <div class="section-split section-split-light">
+            <header class="section-heading align-left light-heading">
+              <h2 id="outcomes-title">Não vendemos uma lista de serviços. <em>Montamos o caminho para o resultado.</em></h2>
+            </header>
+            <p class="section-intro-copy">O formato da operação muda conforme o momento do seu time. A Allyo combina competências diferentes sem obrigar você a coordenar cada fornecedor separadamente.</p>
+          </div>
+
+          <div class="outcome-grid">
+            <article class="outcome-card outcome-card-large"><span>01</span><h3>Lançar uma campanha</h3><p>Conceito, identidade, peças, mídia, landing page e desdobramentos reunidos no mesmo fluxo.</p><div><b>Estratégia</b><b>Design</b><b>Copy</b><b>Motion</b></div></article>
+            <article class="outcome-card outcome-card-pink"><span>02</span><h3>Sustentar canais</h3><p>Conteúdo contínuo com consistência visual e capacidade para responder ao calendário.</p><div><b>Social</b><b>E-mail</b><b>Vídeo</b></div></article>
+            <article class="outcome-card outcome-card-blue"><span>03</span><h3>Construir uma marca</h3><p>Da estratégia aos sistemas visuais que mantêm a marca coerente enquanto ela cresce.</p><div><b>Branding</b><b>Guidelines</b><b>Templates</b></div></article>
+            <article class="outcome-card"><span>04</span><h3>Criar experiências digitais</h3><p>Sites, landing pages e interfaces pensadas para comunicar e converter.</p><div><b>Web</b><b>UI</b><b>Conteúdo</b></div></article>
+            <article class="outcome-card outcome-card-lime"><span>05</span><h3>Escalar produção</h3><p>Automação e IA aplicadas onde reduzem repetição sem empobrecer o trabalho.</p><div><b>Variações</b><b>Automação</b><b>IA</b></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="flow-examples light-section" id="trabalho" aria-labelledby="examples-title">
+        <div class="container">
+          <header class="section-heading centered">
+            <h2 id="examples-title">Cada demanda pede uma <em>configuração diferente.</em></h2>
+          </header>
+
+          <div class="example-grid">
+            <article class="example-card">
+              <div class="example-top"><span>MODELO 01</span><small>LANÇAMENTO</small></div>
+              <div class="example-visual example-visual-campaign">
+                <img src="public/assets/portfolio/cocktail-pernod.png" alt="Visual de campanha e direção de arte" class="example-thumb" />
+                <div class="example-tags-overlay">
+                  <span>Direção Criativa</span>
+                  <span>12 Entregas</span>
+                </div>
+              </div>
+              <h3>Campanha de ponta a ponta</h3>
+              <p>Um squad multidisciplinar para transformar a ideia central em todos os pontos de contato necessários.</p>
+              <ul><li>Direção criativa</li><li>Design e copy</li><li>Motion e vídeo</li></ul>
+            </article>
+
+            <article class="example-card">
+              <div class="example-top"><span>MODELO 02</span><small>RECORRÊNCIA</small></div>
+              <div class="example-visual example-visual-content">
+                <img src="public/assets/portfolio/food-grubhub.png" alt="Conteúdo recorrente de social e vídeo" class="example-thumb" />
+                <div class="example-tags-overlay">
+                  <span>Social Always-On</span>
+                  <span>Sprint Semanal</span>
+                </div>
+              </div>
+              <h3>Conteúdo que não perde o ritmo</h3>
+              <p>Uma célula recorrente que aprende o contexto da marca e mantém os canais abastecidos.</p>
+              <ul><li>Planejamento</li><li>Produção semanal</li><li>Biblioteca de marca</li></ul>
+            </article>
+
+            <article class="example-card">
+              <div class="example-top"><span>MODELO 03</span><small>PRODUTO</small></div>
+              <div class="example-visual example-visual-digital">
+                <img src="public/assets/figma-2.png" alt="Design de produto digital e UX" class="example-thumb" />
+                <div class="example-tags-overlay">
+                  <span>UX/UI System</span>
+                  <span>Handoff Ágil</span>
+                </div>
+              </div>
+              <h3>Experiência digital em movimento</h3>
+              <p>Design e conteúdo trabalhando juntos para tirar páginas e produtos da fila.</p>
+              <ul><li>UX e UI</li><li>Prototipação</li><li>Design system</li></ul>
+            </article>
+          </div>
+          <p class="examples-note">Operações modulares desenhadas sob medida para o objetivo e a escala de cada marca.</p>
+        </div>
+      </section>
+
+      <section class="operations dark-section" id="operacoes" aria-labelledby="operations-title">
+        <div class="container">
+          <header class="section-heading centered light-heading">
+            <h2 id="operations-title">Comece por uma demanda. <em>Escale quando fizer sentido.</em></h2>
+          </header>
+
+          <div class="operation-grid">
+            <article class="operation-card"><span class="operation-index">01</span><h3>Demanda pontual</h3><p>Para uma entrega com início, meio e fim claros.</p><ul><li>Escopo definido</li><li>Squad temporário</li><li>Cronograma fechado</li></ul><a href="#contato">Conversar sobre o projeto <span>↗</span></a></article>
+            <article class="operation-card operation-card-featured"><span class="operation-badge">MAIS FLEXÍVEL</span><span class="operation-index">02</span><h3>Squad contínuo</h3><p>Para times com uma fila constante e necessidades que mudam.</p><ul><li>Capacidade mensal</li><li>Perfis adaptáveis</li><li>Contexto acumulado</li></ul><a href="#contato">Montar meu squad <span>↗</span></a></article>
+            <article class="operation-card"><span class="operation-index">03</span><h3>Operação dedicada</h3><p>Para organizações que precisam integrar processos, times e governança.</p><ul><li>Fluxo personalizado</li><li>Gestão dedicada</li><li>Integrações e automações</li></ul><a href="#contato">Desenhar uma operação <span>↗</span></a></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="difference light-section" id="diferencial" aria-labelledby="difference-title">
+        <div class="container">
+          <header class="section-heading centered">
+            <h2 id="difference-title">Menos coordenação para você. <em>Mais continuidade para o trabalho.</em></h2>
+          </header>
+
+          <div class="difference-grid">
+            <article><img src="public/assets/icon-control.svg" alt="" /><h3>Chega de coordenar cinco fornecedores</h3><p>A demanda entra por um único ponto e segue por um fluxo compartilhado.</p></article>
+            <article><img src="public/assets/icon-flex.svg" alt="" /><h3>O time muda junto com a demanda</h3><p>Entram as competências necessárias para cada momento, sem estrutura ociosa.</p></article>
+            <article><img src="public/assets/icon-quality.svg" alt="" /><h3>Automação onde ela realmente ajuda</h3><p>Usamos IA para acelerar contexto e produção, mantendo julgamento humano no trabalho.</p></article>
+            <article><img src="public/assets/icon-scale.svg" alt="" /><h3>Cada projeto deixa o próximo melhor</h3><p>Decisões, referências e aprendizados permanecem no fluxo para reduzir recomeços.</p></article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer final-cta dark-section" id="contato" aria-label="Rodapé">
+      <div class="container-wide final-cta-inner">
+        <div class="footer-cta-block">
+          <h2>Sua próxima demanda já pode <em>entrar em movimento.</em></h2>
+          <div class="final-cta-actions">
+            <a class="button button-lime" href="#entrar">Enviar um briefing</a>
+            <p>Conte o contexto, o prazo e o que precisa sair do outro lado.</p>
+          </div>
+        </div>
+
+        <div class="footer-directory">
+          <section class="footer-services" aria-labelledby="footer-services-title">
+            <h3 id="footer-services-title">Serviços</h3>
+            <div class="footer-services-grid">
+              <div><h4>Criação e marca</h4><a href="#servicos">Peças publicitárias</a><a href="#servicos">Conteúdo social</a><a href="#servicos">Branding</a><a href="#servicos">Apresentações</a></div>
+              <div><h4>Produção e digital</h4><a href="#servicos">Vídeo e motion</a><a href="#servicos">Fotografia</a><a href="#servicos">Web, UX e UI</a><a href="#servicos">Design 3D</a></div>
+              <div><h4>Estratégia e IA</h4><a href="#servicos">Estratégia de campanha</a><a href="#servicos">Direção criativa</a><a href="#servicos">Redação e copy</a><a href="ia-com-criterio.html">Automação com IA</a></div>
+            </div>
+          </section>
+
+          <section class="footer-navigation" aria-labelledby="footer-navigation-title">
+            <h3 id="footer-navigation-title">Navegação</h3>
+            <div class="footer-navigation-grid">
+              <div><h4>Allyo</h4><a href="#como-funciona">Como funciona</a><a href="#operacoes">Modelos</a><a href="#diferencial">Por que Allyo</a><a href="talento.html">Nosso talento</a></div>
+              <div><h4>Começar</h4><a href="#contato">Enviar briefing</a><a href="#entrar">Entrar</a><span>Contato</span><span>Privacidade</span></div>
+            </div>
+          </section>
+        </div>
+
+        <div class="footer-line">
+          <div class="footer-brand"><img src="public/assets/allyo-logo.svg" alt="Allyo" /><span id="entrar">© 2026 ALLYO</span></div>
+          <div class="footer-legal"><span>Termos de uso</span><span>Privacidade</span><span>Cookies</span></div>
+          <div class="footer-socials" aria-label="Redes sociais"><span>in</span><span>ig</span><span>be</span></div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
